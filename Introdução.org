@@ -1,4 +1,0 @@
-# Algoritmos e Estruturas de Dados
-***
-# Referências
-DROZDEK, Adam.<b>Data Structures and algorithms in C++</b>. Cengage Learning, 2012.
