@@ -8,10 +8,15 @@ Essa experiência gastronômica te dá uma má impressão sobre esse restaurante
 ![](https://github.com/doYourCode/algoritmos_e_estruturas_de_dados/blob/main/wiki/img/pedidos_exemplo_rest_intro_002.png?raw=true)
 Entendi, mas o que isso tem a ver com algoritmos e estruturas de dados? Perceba que sequenciamos as atividades envolvidas na tarefa, e utilizamos listas e uma fila para auxiliar nesse sequenciamento. É justamente isso o que algoritmos fazem (sequenciam  operações para executar uma tarefa), assim como as estruturas de dados (organizam os dados para auxiliar as tarefas). Se esse exemplo parece muito óbvio, é essa a intenção, tornar óbvia a necessidade de utilizarmos algoritmos e estruturas de dados para realizar nossas tarefas, desde as mais básicas até as mais complexas.
 ***
-# TODO
+## Algoritmos
 * definição formal e informal de algoritmos e e.d.
 * pra que servem
 * casos de uso
 ***
-# Referências
-DROZDEK, Adam. Data Structures and algorithms in C++. Cengage Learning, 2012.
+## Estruturas de Dados
+* definição formal e informal de algoritmos e e.d.
+* pra que servem
+* casos de uso
+***
+## Referências
+DROZDEK, Adam. **Data Structures and algorithms in C++**. Cengage Learning, 2012.
