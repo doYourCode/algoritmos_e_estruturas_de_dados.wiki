@@ -9,14 +9,15 @@ Essa experiência gastronômica te dá uma má impressão sobre esse restaurante
 Entendi, mas o que isso tem a ver com algoritmos e estruturas de dados? Perceba que sequenciamos as atividades envolvidas na tarefa, e utilizamos listas e uma fila para auxiliar nesse sequenciamento. É justamente isso o que algoritmos fazem (sequenciam  operações para executar uma tarefa), assim como as estruturas de dados (organizam os dados para auxiliar as tarefas). Se esse exemplo parece muito óbvio, é essa a intenção, tornar óbvia a necessidade de utilizarmos algoritmos e estruturas de dados para realizar nossas tarefas, desde as mais básicas até as mais complexas.
 ***
 ## Algoritmos
-* definição formal e informal de algoritmos e e.d.
+Um algoritmo é um procedimento que consiste em um conjunto de passos ou operações que, executados em uma ordem determinada, realizam uma determinada tarefa. No contexto computacional vemos algumas definições que apesar de diversas, se complementam. Uma definição comumente encontrada é a de que podemos dizer que o algoritmo é um conjunto finito de passos elementares que são aplicados sistematicamente até que uma solução seja atingida, ou seja, de forma simples, podemos dizer que um algoritmo define o caminho que deve ser seguido para chegar até a solução de um determinado problema. Em outra definição vemos um enfoque na noção de que todo algoritmo recebe uma entrada, realiza sua tarefa e entrega uma saída ao final, conforme explica Cormen (2002, apud ASCENCIO, 2010) "um algoritmo é qualquer procedimento computacional bem definido que toma algum valor ou conjunto de valores como entrada e produz algum valor ou conjunto de valores como saída".
 * pra que servem
 * casos de uso
 ***
 ## Estruturas de Dados
-* definição formal e informal de algoritmos e e.d.
+O estudo de estruturas de dados, um componente fundamental da educação em ciência da computação, serve como base sobre a qual muitos outros campos da ciência da computação são construídos. O conhecimento desse campo, das estruturas de dados, é de importância para os estudantes que desejam trabalhar no desenvolvimento de projetos, implementação, teste ou manutenção de praticamente qualquer sistema de software.
 * pra que servem
 * casos de uso
 ***
 ## Referências
+ASCENCIO, Ana Fernanda. **Estruturas de dados: algoritmos, análise da complexidade e implementações em Java e C/C++**. São Paulo. Pearson Prentice Hall, 2010.
 DROZDEK, Adam. **Data Structures and algorithms in C++**. Cengage Learning, 2012.
